@@ -1,0 +1,207 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: sans-serif;
+}
+header {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(253, 253, 253);
+}
+header::before{
+    content: '';
+    height: 100%;
+    width: 100%;
+    background-color: rgb(207, 42, 20);
+    clip-path: circle(50% at left);
+    position: fixed;
+}
+header::after{
+    content: '';
+    height: 100%;
+    width: 100%;
+    background-color: rgb(60, 158, 211);
+    clip-path: circle(50% at right);
+    position: fixed;
+    z-index: 2;
+}
+.continer {
+  width: 90%;
+  height: 90%;
+  background-color: rgb(0, 0, 0);
+  border-radius: 10px;
+  display: flex;
+  z-index: 5;
+}
+.continer .side {
+  width: 8%;
+  height: 100%;
+  /* background-color: rgb(255, 255, 255); */
+  border-radius: 10px 0 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.continer .side p {
+  margin: 5px 0;
+}
+.continer .side p i {
+  font-size: 25px;
+  /* background-color: aqua; */
+  padding: 10px 0;
+}
+#f {
+  color: rgb(15, 113, 177);
+}
+#f:hover{
+    border-bottom: 1px solid  rgb(15, 113, 177);
+  
+}
+#w {
+  color: rgb(28, 220, 101);
+}
+#w:hover{
+    
+    border-bottom: 1px solid  rgb(15, 177, 15);
+  
+}
+#in {
+  color: rgb(170, 15, 139);
+}
+#in:hover{
+    
+    border-bottom: 1px solid  rgb(166, 15, 177);
+  
+}
+/* /////////////////////////////////// */
+.body {
+  width: 100%;
+  height: 100%;
+  /* background-color: rgba(40, 35, 35, 0.912); */
+  border-radius: 0 10px 10px 0;
+  position: relative;
+  
+}
+.imags{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    margin-bottom:35px ;
+    transform: translateX(-70%);
+    /* background-color: blue; */
+    display: flex;
+
+}
+.imass{
+    position: absolute;
+    left: 50px;
+    
+}
+.imass img{
+    width: 180px;
+
+    transition: all 5.5s ease-in-out;
+}
+.imass img:hover{
+    transform: rotate(4500deg);
+    /* background-color: brown; */
+}
+.imags img{
+    width: 80px;
+    margin: 5px 10px;
+    transition: all 0.8s ease-in-out;
+}
+.imags img:hover{
+    transform: rotate(450deg);
+    /* transform: scale(1.5); */
+}
+nav {
+  width: 100%;
+  /* background-color: rgb(59, 249, 30); */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+}
+nav .logo {
+  text-transform: uppercase;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.1;
+  color: white;
+  transition: all 0.8s ease-in-out;
+}
+nav .logo:hover{
+    color: red;
+}
+ul {
+  display: flex;
+}
+ul li {
+  margin: 0 8px;
+  padding: 10px;
+}
+ul li a {
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  padding: 5px;
+  transition: all 0.8s ease-in-out;
+}
+ul li a:hover{
+    color: red;
+}
+.content{
+    width: 100%;
+  height: 85%;
+    /* background-color: blueviolet; */
+    display: flex;
+}
+.content-text{
+    width: 50%;
+    height: 100%;
+    /* background-color: burlywood; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 25px;
+    
+}
+.content .content-text h1{
+ color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 20px
+}
+.content .content-text p{
+    width: 70%;
+    font-size: 18px;
+    color: white;
+    font-weight: 700;
+}
+.imge{
+    width: 40%;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+}
+.imge img{
+    width: 300px;
+    padding: 10px;
+    transition: all 0.8s ease-in-out;
+    border-radius: 50%;
+    margin-bottom: 210px;
+}
+.imge img:hover{
+    cursor: pointer;
+    
+    
+}
